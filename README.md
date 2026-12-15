@@ -13,6 +13,8 @@
 
 Olá! Sou o Jonathas. Trabalho com suporte de TI desde 2023 e estou na reta final da graduação em Análise e Desenvolvimento de Sistemas. O suporte me ensinou, na prática, a manter um ambiente funcionando. Agora estou aprendendo a construir sistemas, e este perfil acompanha essa evolução.
 
+**Aberto a vagas de suporte de TI (N1 e N2) e estágio em desenvolvimento.**
+
 <p>
   <img src="https://img.shields.io/badge/GLPI-3d444d?style=flat-square" height="24" alt="GLPI">
   <img src="https://img.shields.io/badge/Zabbix-3d444d?style=flat-square" height="24" alt="Zabbix">
